@@ -16,7 +16,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- ===== SEO 기본 메타 ===== -->
 <title>든든한주거복지기금(든든기금) | 청년·저소득층 전세보증금 저리 지원</title>
-<meta name="description" content="든든한주거복지기금(든든기금) 공식 홈페이지. 청년·저소득층을 위한 연 1~2% 저리 전세·월세 보증금 대출지원사업. 매 짝수월 1~15일 접수.">
+<meta name="description" content="든든한주거복지기금(든든기금) 공식 홈페이지. 청년·저소득층을 위한 연 1~2% 저리 전세·월세 보증금 대출지원사업. 2026년 접수 종료, 2027년 진행 여부는 1월 중 공지 예정.">
 <meta name="keywords" content="든든기금, 든든한주거복지기금, 주거복지기금, 청년 전세대출, 저소득층 전세대출, 보증금 대출, 임차보증금 지원, 청년 주거지원, 금융산업공익재단, 나눔과미래, 사회공헌 대출, 무이자 대출, 저리 대출, 주거취약계층 지원">
 <meta name="author" content="사단법인 나눔과미래">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -58,7 +58,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- ===== Twitter Cards ===== -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="든든한주거복지기금(든든기금) 대출지원사업">
-<meta name="twitter:description" content="든든한주거복지기금(든든기금) 공식 홈페이지. 청년 최대 1,500만원·저소득층 최대 500만원, 연 1~2% 저리 보증금 대출. 매 짝수월 1~15일 신청 접수.">
+<meta name="twitter:description" content="든든한주거복지기금(든든기금) 공식 홈페이지. 청년 최대 1,500만원·저소득층 최대 500만원, 연 1~2% 저리 보증금 대출. 2026년 접수 종료, 2027년 진행 여부는 1월 중 공지 예정.">
 <meta name="twitter:image" content="https://safehome.warmfund.net/og-image-v2.png">
 <meta name="twitter:image:alt" content="든든한주거복지기금 대출지원사업">
 
@@ -151,7 +151,7 @@ wcs_do();
       "name": "신청은 언제 할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2026년 6월부터 2027년 4월까지 매 짝수월 1일~15일에 접수합니다."
+        "text": "2026년 신청 접수는 모두 종료되었습니다. 2027년 진행 여부는 미정이며, 1월 중 홈페이지에 공지할 예정입니다."
       }
     },
     {
@@ -178,6 +178,23 @@ wcs_do();
         crossorigin="anonymous"></script>
 -->
 <style>
+  /* ===== 상단 공지 띠 (2027년 진행 여부 안내) ===== */
+  .site-notice {
+    position: sticky; top: 0; z-index: 45;
+    padding: 11px 16px;
+    background: #000096; color: #fff;
+    font-size: 15px; font-weight: 600; line-height: 1.5;
+    text-align: center; word-break: keep-all;
+  }
+  .site-notice b { color: #FFB04A; font-weight: 800; }
+  .site-notice .sn-m { display: none; }
+  @media (max-width: 767px) {
+    .site-notice { padding: 9px 14px; font-size: 14px; }
+    .site-notice .sn-pc { display: none; }
+    .site-notice .sn-m { display: inline; }
+  }
+  html { scroll-padding-top: 48px; }
+  @media (max-width: 767px) { html { scroll-padding-top: 60px; } }
 
   /* ===== Hero 후원사 라벨 (Image2 형태: 로고2개 + 원문 문장) ===== */
   /* 컨테이너 — 화면 폭 안에 안전하게 가둠 */
@@ -1639,6 +1656,12 @@ wcs_do();
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
+<!-- ========================= 상단 공지 띠 (2027년 진행 여부 확정 시 문구 교체 또는 이 블록 삭제) ========================= -->
+<div class="site-notice" role="region" aria-label="공지">
+  <span class="sn-pc"><span aria-hidden="true">📢</span> 2026년 신청 접수가 모두 종료되었습니다. 2027년 진행 여부는 미정이며, <b>1월 중</b> 홈페이지에 안내드리겠습니다.</span>
+  <span class="sn-m"><span aria-hidden="true">📢</span> 2026년 신청 접수가 모두 종료되었습니다.<br/>2027년 진행 여부는 미정, <b>1월 중</b> 공지 예정</span>
+</div>
+
 <!-- ========================= HERO ========================= -->
 <section class="hero-bg relative overflow-hidden">
   <!-- decorative blobs -->
@@ -1844,7 +1867,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mt-10 inline-flex items-start md:items-center gap-2 bg-white/80 backdrop-blur px-5 py-3 rounded-3xl md:rounded-full puff rise delay-500 max-w-[92vw]" data-editable contenteditable="false">
       <span class="text-base flex-shrink-0 mt-0.5 md:mt-0">📅</span>
       <span class="text-[13px] md:text-sm font-bold text-[var(--ink)] text-left md:text-center">
-        2026년 6월 ~ 2027년 4월<br class="md:hidden"/><span class="hidden md:inline"> · </span><span class="text-[var(--secondary)]">매 짝수월 1일~15일</span> 신청 접수
+        2026년 신청 접수 종료<br class="md:hidden"/><span class="hidden md:inline"> · </span>2027년 진행 여부 <span class="text-[var(--secondary)]">1월 중 공지 예정</span>
       </span>
     </div>
   </div>
@@ -2623,25 +2646,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="section-label" data-editable contenteditable="false">신청 기간</span>
       <div class="slash mt-4"></div>
       <h2 class="font-pretendard-bold text-3xl md:text-5xl mt-4" data-editable contenteditable="false">신청은 언제 할 수 있나요?</h2>
-      <p class="text-[var(--ink-2)] mt-4 text-[15px]" data-editable contenteditable="false">신청 접수일과 이후 접수일을 미리 확인해 주세요. <strong class="text-[var(--secondary)] font-bold">예산 소진 시 조기 종료될 수 있습니다.</strong></p>
+      <p class="text-[var(--ink-2)] mt-4 text-[15px]" data-editable contenteditable="false">2026년 신청 접수가 모두 종료되었습니다. <strong class="text-[var(--secondary)] font-bold">2027년 진행 여부는 1월 중 안내드리겠습니다.</strong></p>
     </div>
 
     <div class="mt-8 balloon bg-white p-6 md:p-10">
       <!-- first highlight -->
       <div class="rounded-3xl p-6 md:p-8 text-center" style="background: linear-gradient(135deg, #000096, #1a1aa8); color:white;">
-        <div id="apply-period-label" class="text-sm font-bold opacity-80" data-editable contenteditable="false">다음 신청 접수</div>
-        <div id="apply-period-date" class="font-pretendard-bold text-3xl md:text-5xl mt-2" data-editable contenteditable="false">2026년 10월 1일 ~ 10월 15일</div>
-        <div id="apply-period-sub" class="text-xs md:text-sm mt-3 opacity-90" data-editable contenteditable="false">이후 2027년 4월까지 <span class="text-[#FFB04A] font-bold">짝수월 1일~15일 접수</span></div>
+        <div id="apply-period-label" class="text-sm font-bold opacity-80" data-editable contenteditable="false">신청 접수 안내</div>
+        <div id="apply-period-date" class="font-pretendard-bold text-3xl md:text-5xl mt-2" data-editable contenteditable="false">2026년 접수 종료</div>
+        <div id="apply-period-sub" style="word-break:keep-all;" class="text-xs md:text-sm mt-3 opacity-90" data-editable contenteditable="false">2027년 진행 여부는 미정이며, <span class="text-[#FFB04A] font-bold">1월 중 홈페이지에 공지</span>할 예정입니다</div>
       </div>
 
       <!-- timeline -->
       <div class="mt-10">
         <div class="relative">
           <div class="timeline-track absolute left-0 right-0 top-1/2 -translate-y-1/2"></div>
-          <div class="relative grid grid-cols-3 md:grid-cols-6 gap-3 md:gap-4">
+          <div class="relative grid grid-cols-4 gap-3 md:gap-4">
             <div class="text-center">
               <div class="tl-dot tone-primary is-past mx-auto w-12 h-12 rounded-full flex items-center justify-center font-pretendard-bold text-sm" data-ym="2026-06" data-tone="primary">6월</div>
-              <div class="tl-label mt-2 text-[11px] md:text-xs font-bold text-[var(--ink-2)]" data-editable contenteditable="false">2026 · 1~15일</div>
+              <div class="tl-label mt-2 text-[11px] md:text-xs font-bold text-[var(--ink-2)]" data-editable contenteditable="false">1~15일</div>
             </div>
             <div class="text-center">
               <div class="tl-dot tone-primary is-next mx-auto w-12 h-12 rounded-full flex items-center justify-center font-pretendard-bold text-sm" data-ym="2026-08" data-tone="primary">8월</div>
@@ -2655,6 +2678,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="tl-dot tone-primary is-future mx-auto w-12 h-12 rounded-full flex items-center justify-center font-pretendard-bold text-sm" data-ym="2026-12" data-tone="primary" data-review="12/23" data-result="12/24" data-contract="1/6~" data-contract-name="대출 집행" data-note="※ 12월 회차는 결과 통보 후 2027년 1월 6일 이후 대출 집행이 가능합니다. 세부 일정은 심사 상황에 따라 달라질 수 있습니다.">12월</div>
               <div class="tl-label mt-2 text-[11px] md:text-xs font-bold text-[var(--ink-2)]" data-editable contenteditable="false">1~15일</div>
             </div>
+            <!-- 2027년 회차: 진행 여부 미정으로 숨김. 진행 확정 시 이 주석을 풀고 위 grid-cols-4 를 grid-cols-3 md:grid-cols-6 으로 되돌리면 자동 계산이 다시 작동
             <div class="text-center">
               <div class="tl-dot tone-secondary is-future mx-auto w-12 h-12 rounded-full flex items-center justify-center font-pretendard-bold text-sm" data-ym="2027-02" data-tone="secondary">2월</div>
               <div class="tl-label mt-2 text-[11px] md:text-xs font-bold text-[var(--ink-2)]" data-editable contenteditable="false">2027 · 1~15일</div>
@@ -2663,6 +2687,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="tl-dot tone-secondary is-future mx-auto w-12 h-12 rounded-full flex items-center justify-center font-pretendard-bold text-sm" data-ym="2027-04" data-tone="secondary">4월</div>
               <div class="tl-label mt-2 text-[11px] md:text-xs font-bold text-[var(--ink-2)]" data-editable contenteditable="false">1~15일</div>
             </div>
+            -->
           </div>
         </div>
       </div>
@@ -2708,7 +2733,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="mt-8 bg-[#FFF1A8] rounded-2xl p-4 flex items-center gap-3">
         <span class="text-lg">⚠️</span>
-        <span class="text-sm font-semibold text-[var(--ink)]" data-editable contenteditable="false">예산 소진 시 조기 종료될 수 있습니다. 신청 기간과 제출서류를 미리 확인해 주세요.</span>
+        <span class="text-sm font-semibold text-[var(--ink)]" data-editable contenteditable="false">지금은 신청을 받지 않습니다. 2027년 진행 여부가 정해지면 홈페이지에 안내드리겠습니다.</span>
       </div>
     </div>
   </div>
@@ -2756,10 +2781,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     // 상단 하이라이트 박스 갱신
     if (allClosed) {
-      var last = periods[periods.length - 1];
-      if (labelEl) labelEl.textContent = '신청 접수 종료';
-      dateEl.textContent = fmt(last);
-      if (subEl) subEl.innerHTML = '모든 접수 회차가 종료되었습니다';
+      if (labelEl) labelEl.textContent = '신청 접수 안내';
+      dateEl.textContent = '2026년 접수 종료';
+      if (subEl) subEl.innerHTML = '2027년 진행 여부는 미정이며, <span class="text-[#FFB04A] font-bold">1월 중 홈페이지에 공지</span>할 예정입니다';
     } else {
       var cur = periods[currentIdx];
       if (labelEl) labelEl.textContent = isActive ? '지금 신청 접수 중' : '다음 신청 접수';
@@ -3303,7 +3327,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="faq-icon w-7 h-7 rounded-full bg-[var(--primary-tint)] text-[var(--primary)] font-bold inline-flex items-center justify-center flex-shrink-0">+</span>
           </summary>
           <p class="faq-answer mt-4 text-sm text-[var(--ink-2)] leading-relaxed pl-6" data-editable contenteditable="false">
-            우편 접수는 <b style="color:var(--primary);">접수 마감일인 매 짝수월 15일 소인분(우체국 도장이 찍힌 날짜 기준)까지</b> 인정됩니다.
+            우편 접수는 <b style="color:var(--primary);">접수 마감일 소인분(우체국 도장이 찍힌 날짜 기준)까지</b> 인정됩니다.
           </p>
         </details>
 
@@ -3355,7 +3379,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- 부제 -->
     <p class="mt-6 text-[15px] md:text-base font-bold text-[var(--ink-2)]" data-editable contenteditable="false">
-      신청 가능 여부를 확인하고 지금 신청하세요
+      2027년 진행 여부는 1월 중 홈페이지에 안내드리겠습니다
     </p>
 
     <!-- 3개 CTA 알약 (흰 배경 + 노란 강조) -->

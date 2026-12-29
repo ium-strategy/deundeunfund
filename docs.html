@@ -591,6 +591,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .dp-top, .dp-bottom, .dp-kakao, .dp-top-btn, .dc-filter, .dp-quick, .dp-bulk, .dp-shead, .dp-defs, .dp-copybtn, .dp-slash, .dc-issue, .modal-backdrop, .toast { display: none !important; }
         body { padding-bottom: 0; background: #fff; }
   }
+  /* ===== 상단 공지 띠 (2027년 진행 여부 안내) ===== */
+  .site-notice {
+    padding: 11px 16px;
+    background: #000096; color: #fff;
+    font-size: 15px; font-weight: 600; line-height: 1.5;
+    text-align: center; word-break: keep-all;
+  }
+  .site-notice b { color: #FFB04A; font-weight: 800; }
+  .site-notice .sn-m { display: none; }
+  @media (max-width: 767px) {
+    .site-notice { padding: 9px 14px; font-size: 14px; }
+    .site-notice .sn-pc { display: none; }
+    .site-notice .sn-m { display: inline; }
+  }
+  @media print { .site-notice { display: none !important; } }
 </style>
 </head>
 <body>
@@ -598,6 +613,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T63SB5FK"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- ========================= 상단 공지 띠 (2027년 진행 여부 확정 시 문구 교체 또는 이 블록 삭제) ========================= -->
+<div class="site-notice" role="region" aria-label="공지">
+  <span class="sn-pc"><span aria-hidden="true">📢</span> 2026년 신청 접수가 모두 종료되었습니다. 2027년 진행 여부는 미정이며, <b>1월 중</b> 홈페이지에 안내드리겠습니다.</span>
+  <span class="sn-m"><span aria-hidden="true">📢</span> 2026년 신청 접수가 모두 종료되었습니다.<br/>2027년 진행 여부는 미정, <b>1월 중</b> 공지 예정</span>
+</div>
 
 <header class="dp-top">
   <a href="index.html#docs" class="dp-back" aria-label="홈으로 돌아가기">
@@ -617,7 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="dc-alert">
         <span class="dc-alert-ico" aria-hidden="true">📅</span>
-        <span><b>접수일 기준 1개월 이내 발급분만 유효</b>합니다. 접수 기간(짝수월 1일~15일)에 맞춰 발급해 주세요.</span>
+        <span><b>접수일 기준 1개월 이내 발급분만 유효</b>합니다. 2026년 접수는 종료되었으니, 2027년 진행 여부가 공지된 뒤 발급해 주세요.</span>
       </div>
       <div class="dc-alert dc-alert--sub">
         <span class="dc-alert-ico" aria-hidden="true">🖨️</span>
